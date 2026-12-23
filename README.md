@@ -1,9 +1,9 @@
 # phosh-overlay-gestures-simple
-Additional swipe gestures to use with Phosh using [lisgd](https://git.sr.ht/~mil/lisgd and [eww](https://github.com/elkowar/eww) (also used as a little hack to partially block input on the right edge with blank transparent narrow widget, so the swipes would not be passed to the underlying application)).
+Additional swipe gestures to use with Phosh using [lisgd](https://git.sr.ht/~mil/lisgd) and [eww](https://github.com/elkowar/eww) (also used as a little hack to partially block input on the right edge with blank transparent narrow widget, so the swipes would not be passed to the underlying application)).
 
-Made for use with [Droidian port for Poco X3 Pro](https://github.com/droidian-vayu/device-page), the upstream app is available in it's apt repo, though I think it should work anywhere with Phosh (or maybe even without, nothing Phosh-specific here, maybe only keybinding emulation).
+Made for use with [Droidian port for Poco X3 Pro](https://github.com/droidian-vayu/device-page), although I think it should work anywhere with Phosh (or maybe even without, nothing Phosh-specific here, maybe only keybinding emulation).
 
-Simplified fork of [phosh-overlay-gestures](https://github.com/vacuumbeef/phosh-overlay-gestures) by vacuumbeef.
+Simplified fork of [phosh-overlay-gestures](https://github.com/vacuumbeef/phosh-overlay-gestures) by vacuumbeef, the upstream app is available in it's apt repo.
 
 Installable .deb is built by github actions.
 

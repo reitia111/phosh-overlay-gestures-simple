@@ -2,6 +2,6 @@
 Type=Application
 Name=Phosh Overlay Launch
 Comment=Sets LISGD input device and launches Phosh overlay script at login
-Exec=sh -c 'export LISGD_INPUT_DEVICE="/dev/input/event4" && /usr/local/bin/phosh-overlay-launch.sh'
+Exec=sh -c 'export LISGD_INPUT_DEVICE="/dev/input/event4" && /usr/bin/phosh-overlay-launch.sh'
 Terminal=false
 X-GNOME-Autostart-enabled=true
