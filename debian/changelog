@@ -1,4 +1,4 @@
-phosh-overlay-gestures (0.2-1) main; urgency=medium
+phosh-overlay-gestures-simple (0.2-1) main; urgency=medium
 
   * update to remove rofi dependency and overlay menu, simplify whole app
 
