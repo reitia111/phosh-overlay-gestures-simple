@@ -1,12 +1,12 @@
-Package: phosh-overlay-gestures-simple
 Source: phosh-overlay-gestures-simple
-Version: 0.2
-Maintainer: tiarei111
 Section: utils
 Priority: optional
-Architecture: all
-Build-Depends: debhelper-compat (= 13)
 Standards-Version: 4.6.2
-Rules-Requires-Root: no
+Maintainer: tiarei111
+Build-Depends: debhelper-compat (= 13)
+
+Package: phosh-overlay-gestures-simple
+Architecture: all
 Depends: lisgd, eww, wtype, libnotify-bin
 Description: Additional swipe gestures to use with phosh (using lisgd and eww)
+Rules-Requires-Root: no
