@@ -6,6 +6,6 @@ Maintainer: tiarei111
 Build-Depends: debhelper-compat (= 13)
 
 Package: phosh-overlay-gestures-simple
-Architecture: all
+Architecture: arm64
 Depends: lisgd, eww, wtype, libnotify-bin
 Description: Additional swipe gestures to use with phosh (using lisgd and eww)
