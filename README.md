@@ -1,7 +1,7 @@
 # phosh-overlay-gestures
-Additional swipe gestures to use with Phosh using [lisgd](https://git.sr.ht/~mil/lisgd), and quick menu overlay using [eww](https://github.com/elkowar/eww) (also used as a little hack to partially block input on the right edge with blank transparent narrow widget, so the swipes would not be passed to the underlying application)
+Additional swipe gestures to use with Phosh using [lisgd](https://git.sr.ht/~mil/lisgd and [eww](https://github.com/elkowar/eww) (also used as a little hack to partially block input on the right edge with blank transparent narrow widget, so the swipes would not be passed to the underlying application)).
 
-Made for use with [Droidian port for Poco X3 Pro](https://github.com/droidian-vayu/device-page) and available in it's apt repo, though I think it should work anywhere with Phosh (or maybe even without, nothing Phosh-specific here, maybe only keybinding emulation)
+Made for use with [Droidian port for Poco X3 Pro](https://github.com/droidian-vayu/device-page), the upstream app is available in it's apt repo, though I think it should work anywhere with Phosh (or maybe even without, nothing Phosh-specific here, maybe only keybinding emulation).
 
 ## Dependencies
 - [lisgd](https://git.sr.ht/~mil/lisgd)
@@ -14,7 +14,9 @@ Made for use with [Droidian port for Poco X3 Pro](https://github.com/droidian-va
 
 `export LISGD_INPUT_DEVICE="/dev/input/event4"`
 
-* `phosh-overlay-launch.sh` launches the whole thing
+* `phosh-overlay-launch.sh` launches the whole thing.
+
+An example .desktop file is included in the files, it can be placed in $HOME/.config/autostart to start the app automatically at login.
   
 ### Gestures
 
