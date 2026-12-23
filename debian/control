@@ -1,0 +1,8 @@
+Package: phosh-overlay-gestures
+Version: 0.2
+Maintainer: tiarei111
+Section: utils
+Priority: optional
+Depends: lisgd, eww, wtype, libnotify-bin
+Architecture: all
+Description: Additional swipe gestures to use with phosh (using lisgd and eww)

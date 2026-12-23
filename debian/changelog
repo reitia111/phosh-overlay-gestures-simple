@@ -1,0 +1,7 @@
+phosh-overlay-gestures (0.2-1) main; urgency=medium
+
+  * update to remove rofi dependency and overlay menu, simplify whole app
+
+  * initial. (Closes: #XXXXXX)
+
+ -- vacuumbeef <vacuumbeef@vacuumbeef>  Fri, 03 Nov 2023 23:11:13 +0300
