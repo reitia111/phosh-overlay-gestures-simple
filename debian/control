@@ -9,4 +9,3 @@ Package: phosh-overlay-gestures-simple
 Architecture: all
 Depends: lisgd, eww, wtype, libnotify-bin
 Description: Additional swipe gestures to use with phosh (using lisgd and eww)
-Rules-Requires-Root: no
